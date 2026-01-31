@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+background: #020617;
+border: 1px solid #1e293b;
+border-radius: 16px;
+padding: 32px;
+box-shadow: 0 10px 30px rgba(0,0,0,.3);
+}
+
+
+.card h2 {
+margin-bottom: 12px;
+font-size: 1.5rem;
+}
+
+
+.card p {
+color: #cbd5f5;
+line-height: 1.6;
+margin-bottom: 20px;
+}
+
+
+.btn {
+display: inline-block;
+padding: 12px 20px;
+background: #2563eb;
+color: white;
+border-radius: 10px;
+text-decoration: none;
+font-weight: bold;
+transition: transform .15s ease, background .15s ease;
+}
+
+
+.btn:hover {
+background: #1d4ed8;
+transform: translateY(-2px);
+}
+
+
+footer {
+text-align: center;
+padding: 16px;
+font-size: 0.9rem;
+color: #64748b;
+border-top: 1px solid #1e293b;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Witaj na mojej stronie</h1>
+<p>Hostowane na GitHub Pages</p>
+</header>
+
+
+<main>
+<div class="card">
+<h2>🚀 Start</h2>
+<p>
+To jest prosta strona HTML gotowa do wrzucenia na <b>GitHub Pages</b>.
+Możesz ją rozbudować o podstrony, JS, formularze lub podpiąć własną domenę.
+</p>
+<a class="btn" href="https://github.com" target="_blank">Mój GitHub</a>
+</div>
+</main>
+
+
+<footer>
+© 2026 • Zrobione przez Mati
+</footer>
+</body>
+</html>
